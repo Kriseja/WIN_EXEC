@@ -1,0 +1,12 @@
+{
+  "name": "Exemple Résumé XLS",
+  "version": "0.1.0",
+  "description": "Calcule le nombre total de lignes à travers les fichiers XLS/XLSX.",
+  "params": [
+    {"name": "sheet", "label": "Nom de feuille (optionnel)", "type": "string", "default": "", "required": false},
+    {"name": "save_csv", "label": "Sauvegarder aussi en CSV", "type": "bool", "default": true},
+    {"name": "sample_rows", "label": "Echantillon (0=Tous)", "type": "int", "default": 0}
+  ]
+}
+
+

@@ -1,0 +1,64 @@
+/* Financial Suite 2025 inspired theme (clean, modern, high-contrast) */
+QWidget {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  font-size: 14px;
+  color: #1c2333;
+  background: #f5f7fb;
+}
+
+QListWidget {
+  background: #f0f3f9;
+  border: none;
+}
+QListWidget::item {
+  padding: 10px 12px;
+}
+QListWidget::item:selected {
+  background: #2d5fff;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+QPushButton {
+  background: #2d5fff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+}
+QPushButton:hover {
+  background: #234be0;
+}
+QPushButton:disabled {
+  background: #b6c3ff;
+}
+
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+  background: #ffffff;
+  border: 1px solid #d9dfeb;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+QComboBox QAbstractItemView {
+  background: #ffffff;
+  selection-background-color: #2d5fff;
+  selection-color: #ffffff;
+}
+
+QGroupBox {
+  border: 1px solid #e2e8f4;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+QGroupBox::title {
+  subcontrol-origin: margin;
+  left: 10px;
+  padding: 0 4px;
+  color: #49526a;
+}
+
+QLabel[role="subtitle"] {
+  color: #5b6480;
+}
+
+
